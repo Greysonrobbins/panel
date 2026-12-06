@@ -1,0 +1,11 @@
+# Example only: set the name and D1 details for your own Worker before deploying.
+name = "hex-panel"
+main = "worker-hex.js"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[[d1_databases]]
+binding = "D1"
+database_name = "REPLACE_WITH_D1_DATABASE_NAME"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
